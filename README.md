@@ -12,7 +12,7 @@ in the phone's mirrored Chromecast image.
 
 1. Install the `phone` APK on Kristin's Galaxy phone and the `watch` APK on the watch.
 2. Open the phone app and enable **Teacher Pointer** under Android Accessibility.
-3. Open the watch app. Drag your finger to move the red dot; tap to show/hide it.
+3. Open the watch app. Drag your finger to move the persistent red dot; tap to show/hide it.
 4. Keep the existing Chromecast session running. The pointer is drawn on the phone
    display, so it is included in screen mirroring.
 
